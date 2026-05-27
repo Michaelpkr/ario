@@ -1,7 +1,7 @@
 package com.discog.backend.controller;
 
-import com.discog.backend.client.SpotifyArtist;
-import com.discog.backend.service.SpotifyService;
+import com.discog.backend.client.SoundChartsArtist;
+import com.discog.backend.service.SoundChartsService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -9,23 +9,15 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import java.util.List;
-
 @RestController
-@RequestMapping("/api/artists")
+@RequestMapping("/api/items")
 @RequiredArgsConstructor
 public class ArtistController {
-    private final SpotifyService spotifyService;
-
-    @CrossOrigin(origins = {"http://localhost:5173", "https://ario-three.vercel.app"})
-    @GetMapping("/obscure")
-    List<SpotifyArtist> obscureArtists(@RequestParam String query) {
-       return spotifyService.getObscureArtists(query);
-    }
+    private final SoundChartsService soundChartsService;
 
     @CrossOrigin(origins = {"http://localhost:5173", "https://ario-three.vercel.app"})
     @GetMapping("/artist")
-    SpotifyArtist singleArtist(@RequestParam String query) {
-        return spotifyService.getIndividualArtist(query);
+    SoundChartsArtist singleArtist(@RequestParam String query) {
+        return soundChartsService.getIndividualArtist(query);
     }
 }

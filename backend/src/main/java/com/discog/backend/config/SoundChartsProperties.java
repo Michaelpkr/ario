@@ -6,8 +6,8 @@ import org.springframework.stereotype.Component;
 
 @Data
 @Component
-@ConfigurationProperties(prefix = "spotify")
-public class SpotifyProperties {
+@ConfigurationProperties(prefix = "soundcharts")
+public class SoundChartsProperties {
     private String clientId;
     private String clientSecret;
 }
