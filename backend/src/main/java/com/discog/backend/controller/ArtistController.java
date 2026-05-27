@@ -10,14 +10,14 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/api/items")
+@RequestMapping("/api/artists")
 @RequiredArgsConstructor
 public class ArtistController {
     private final SoundChartsService soundChartsService;
 
     @CrossOrigin(origins = {"http://localhost:5173", "https://ario-three.vercel.app"})
     @GetMapping("/artist")
-    SoundChartsArtist singleArtist(@RequestParam String query) {
+    public SoundChartsArtist singleArtist(@RequestParam String query) {
         return soundChartsService.getIndividualArtist(query);
     }
 }
