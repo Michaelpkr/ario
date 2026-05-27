@@ -54,10 +54,14 @@ export default function Discover() {
                     <Card key={artist.uuid} sx={{ width: 160 }}>
                         <a href={artist.appUrl} target="_blank" rel="noreferrer" style={{ display: 'block', cursor: 'pointer' }}>
                             <img alt={artist.name} src={artist.imageUrl} width="160" style={{ display: 'block' }} />
+                        </a>
                         <CardContent>
                             <Typography variant="h6" fontSize={14}>{artist.name}</Typography>
+                            {/* TODO: Step 5 — Display followerCount here once the backend sends it.
+                                Add a Typography line similar to the name above.
+                                Format the number so it's readable (e.g. 7,632,735 not 7632735).
+                                Hint: use .toLocaleString() on the number. */}
                         </CardContent>
-                        </a>
                     </Card>
                 ))}
             </Box>
