@@ -4,6 +4,7 @@ import day3 from '../posts/day-3.jsx'
 import day4 from '../posts/day-4.jsx'
 import day5 from '../posts/day-5.jsx'
 import day6 from '../posts/day-6.jsx'
+import day7 from '../posts/day-7.jsx'
 
 const posts = [
   {
@@ -47,6 +48,13 @@ const posts = [
     date: "2026-05-11",
     summary: "CORS errors, type bugs, and finding the limits of Spotify's API.",
     content: day6,
+  },
+  {
+    id: 7,
+    title: "Day 7",
+    date: "2026-05-26",
+    summary: "Migrating to SoundCharts, and the one-word fix that took hours to find.",
+    content: day7,
   },
 ]
 
